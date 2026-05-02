@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Listen — Jordan Aycock</title>
+  <meta name="description" content="Hear Jordan Aycock's mix work — selected tracks across artists, worship, and independent releases.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <div class="site-bg"><div class="site-bg__img"></div><div class="site-bg__overlay"></div></div>
+
+  <!-- Navigation -->
+  <nav class="nav">
+    <ul class="nav__links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="listen.html">Listen</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <button class="nav__toggle" aria-label="Toggle menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero hero--sm">
+    <span class="hero__eyebrow">Selected Work</span>
+    <h1 class="hero__name">jordan aycock</h1>
+  </section>
+
+  <!-- Spotify Embed -->
+  <section class="spotify-section fade-up">
+    <span class="spotify-section__label">Playlist</span>
+    <div class="spotify-embed">
+      <!--
+        To update: replace YOUR_PLAYLIST_ID_HERE with your actual Spotify playlist ID.
+        Example: https://open.spotify.com/embed/playlist/37i9dQZF1DXcBWIGoYBM5M
+        The playlist ID is the string after /playlist/ in the Spotify share URL.
+      -->
+      <iframe
+        src="https://open.spotify.com/embed/playlist/37i9dQZF1DXcBWIGoYBM5M?utm_source=generator&theme=0"
+        allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+        loading="lazy"
+        title="Jordan Aycock — Selected Work"
+      ></iframe>
+    </div>
+  </section>
+
+  <!-- Featured Tracks -->
+  <section class="tracks fade-up">
+    <span class="tracks__label">Featured Tracks</span>
+
+    <div class="track-list">
+
+      <div class="track-item">
+        <span class="track-num">01</span>
+        <span class="track-title">Track Title Here</span>
+        <span class="track-artist">Artist Name</span>
+        <span class="track-role">Mix</span>
+      </div>
+
+      <div class="track-item">
+        <span class="track-num">02</span>
+        <span class="track-title">Track Title Here</span>
+        <span class="track-artist">Artist Name</span>
+        <span class="track-role">Mix</span>
+      </div>
+
+      <div class="track-item">
+        <span class="track-num">03</span>
+        <span class="track-title">Track Title Here</span>
+        <span class="track-artist">Artist Name</span>
+        <span class="track-role">Mix / Master</span>
+      </div>
+
+      <div class="track-item">
+        <span class="track-num">04</span>
+        <span class="track-title">Track Title Here</span>
+        <span class="track-artist">Worship / Church</span>
+        <span class="track-role">Mix</span>
+      </div>
+
+      <div class="track-item">
+        <span class="track-num">05</span>
+        <span class="track-title">Track Title Here</span>
+        <span class="track-artist">Artist Name</span>
+        <span class="track-role">Master</span>
+      </div>
+
+      <div class="track-item">
+        <span class="track-num">06</span>
+        <span class="track-title">Track Title Here</span>
+        <span class="track-artist">Artist Name</span>
+        <span class="track-role">Mix</span>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <div class="cta-section fade-up">
+    <span class="cta-section__label">Like what you hear?</span>
+    <p class="cta-section__title">Let's work on your music.</p>
+    <a href="contact.html" class="btn btn--primary">Book a Mix</a>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2024 Jordan Aycock &nbsp;·&nbsp; <a href="mailto:jordan@example.com">jordan@example.com</a></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

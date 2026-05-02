@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book a Mix — Jordan Aycock</title>
+  <meta name="description" content="Book a professional mix with Jordan Aycock. Tell me about your project and I'll get back to you within 24–48 hours.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <div class="site-bg"><div class="site-bg__img"></div><div class="site-bg__overlay"></div></div>
+
+  <!-- Navigation -->
+  <nav class="nav">
+    <ul class="nav__links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="listen.html">Listen</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <button class="nav__toggle" aria-label="Toggle menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero hero--sm">
+    <span class="hero__eyebrow">Contact</span>
+    <h1 class="hero__name">start your mix</h1>
+    <p class="hero__title">Tell me about your project and I'll get back to you within 24–48 hours.</p>
+  </section>
+
+  <!-- Contact Form -->
+  <section class="contact-section fade-up">
+
+    <form class="form" name="contact" method="POST" action="#">
+      <!--
+        To use with Netlify Forms: add data-netlify="true" to <form>
+        To use with Formspree: set action="https://formspree.io/f/YOUR_ID"
+      -->
+
+      <div class="form__row">
+        <div class="form__field">
+          <label class="form__label" for="name">Name</label>
+          <input
+            class="form__input"
+            type="text"
+            id="name"
+            name="name"
+            placeholder="Your name"
+            required
+            autocomplete="name"
+          >
+        </div>
+        <div class="form__field">
+          <label class="form__label" for="email">Email</label>
+          <input
+            class="form__input"
+            type="email"
+            id="email"
+            name="email"
+            placeholder="your@email.com"
+            required
+            autocomplete="email"
+          >
+        </div>
+      </div>
+
+      <div class="form__field">
+        <label class="form__label" for="project-type">Project Type</label>
+        <div class="form__select-wrap">
+          <select class="form__select" id="project-type" name="project_type" required>
+            <option value="" disabled selected>Select project type...</option>
+            <option value="single">Single</option>
+            <option value="ep-album">EP / Album</option>
+            <option value="church-worship">Church / Worship</option>
+            <option value="live-recording">Live Recording</option>
+            <option value="other">Other</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="form__field">
+        <label class="form__label" for="message">About Your Project</label>
+        <textarea
+          class="form__textarea"
+          id="message"
+          name="message"
+          placeholder="Tell me about your project — style, deadline, number of tracks, references, budget, etc."
+          required
+        ></textarea>
+      </div>
+
+      <div class="form__actions">
+        <button type="submit" class="btn btn--primary">Request a Mix</button>
+        <p class="form__note">I respond to every inquiry personally.</p>
+      </div>
+
+    </form>
+
+    <!-- Info below form -->
+    <div class="contact-info">
+      <div class="contact-info__item">
+        <span class="contact-info__label">Turnaround</span>
+        <span class="contact-info__value">48–72 hours<br>for most projects</span>
+      </div>
+      <div class="contact-info__item">
+        <span class="contact-info__label">Revisions</span>
+        <span class="contact-info__value">Included with<br>every project</span>
+      </div>
+      <div class="contact-info__item">
+        <span class="contact-info__label">Delivery</span>
+        <span class="contact-info__value">WAV + MP3<br>streaming-ready</span>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2024 Jordan Aycock &nbsp;·&nbsp; <a href="mailto:jordan@example.com">jordan@example.com</a></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
